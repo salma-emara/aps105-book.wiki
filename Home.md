@@ -2,4 +2,6 @@ Welcome to the repo where I start working on a book for APS105!
 
 These were some references in my learning journey I do not want to lose.
 
-[Compiler on website]()
+[Compiler on website](https://github.com/salmashukry/aps105-book/wiki/Compiler-on-HTML-website)
+
+[Visuals]()
