@@ -6,3 +6,5 @@
 [Sphinx themes](https://sphinx-themes.org/)
 
 [Nice introductory video - Sphinx and Read the docs](https://www.youtube.com/watch?v=qRSb299awB0)
+
+and [notes](https://github.com/readthedocs/tutorial-sphinx-markdown/blob/main/NOTES.md) to do so.
