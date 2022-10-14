@@ -8,6 +8,6 @@ These were some references in my learning journey I do not want to lose.
 
 [Visuals](https://github.com/salmashukry/aps105-book/wiki/Visuals)
 
-[Interactive online books examples]()
+[Interactive online books examples](https://github.com/salmashukry/aps105-book/wiki/Interactive-books)
 
 [Netlify](https://github.com/HangarOrg/sphinx-netlify-cicd)
