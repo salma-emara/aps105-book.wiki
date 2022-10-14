@@ -17,7 +17,7 @@ and [notes](https://github.com/readthedocs/tutorial-sphinx-markdown/blob/main/NO
 
 [pyproject.toml](https://pip.pypa.io/en/stable/reference/build-system/pyproject-toml/)
 
-[sphinx-thebe](https://sphinx-thebe.readthedocs.io/en/latest/use.html)
+[sphinx-thebe](https://sphinx-thebe.readthedocs.io/en/latest/use.html) live coding is broken because thebe is broken
 
 [jupyter-sphinx](https://jupyter-sphinx.readthedocs.io/en/latest/)
 
