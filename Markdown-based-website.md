@@ -8,3 +8,29 @@
 [Nice introductory video - Sphinx and Read the docs](https://www.youtube.com/watch?v=qRSb299awB0)
 
 and [notes](https://github.com/readthedocs/tutorial-sphinx-markdown/blob/main/NOTES.md) to do so.
+
+[Mkdocs]() is an alternative to Sphinx.
+
+## Want interactive C programming
+
+[Sphinx extensions](https://sphinx-extensions.readthedocs.io/en/latest/)
+
+[pyproject.toml](https://pip.pypa.io/en/stable/reference/build-system/pyproject-toml/)
+
+[sphinx-thebe](https://sphinx-thebe.readthedocs.io/en/latest/use.html)
+
+[jupyter-sphinx](https://jupyter-sphinx.readthedocs.io/en/latest/)
+
+[Other programming languages](https://myst-nb.readthedocs.io/en/v0.9.0/examples/coconut-lang.html)
+
+[jupyter-c-kernel](https://github.com/XaverKlemenschits/jupyter-c-kernel)
+
+[Problem solved for jupyter-c-kernel](https://xuedong.github.io/programming/2017/12/27/jupyter-c-kernel.html)
+
+## Jupyter notebook in sphinx
+
+[nbsphinx](https://pypi.org/project/nbsphinx/)
+
+[More details](https://docs.readthedocs.io/en/stable/guides/jupyter.html)
+
+[xeng-cling]
