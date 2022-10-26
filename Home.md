@@ -2,6 +2,8 @@ Welcome to the repo where I start working on a book for APS105!
 
 These were some references in my learning journey I do not want to lose.
 
+[Book Chapters](https://github.com/salmashukry/aps105-book/wiki/Book-Chapters)
+
 [To build a markdown based website](https://github.com/salmashukry/aps105-book/wiki/Markdown-based-website)
 
 [Compiler on website](https://github.com/salmashukry/aps105-book/wiki/Compiler-on-HTML-website)
