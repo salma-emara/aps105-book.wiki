@@ -16,5 +16,7 @@ Do not use difficult words. If so add their meaning in brackets.
 
 Subsections should be short. This will help students in managing their time across sections. It will also make students feel that studying a section is doable.
 
-6- To be continued ...
+6- If possible, add an advanced topic for fast students to explore themselves. And say it is safe to ignore for other students. 
+
+7- To be continued ...
 
