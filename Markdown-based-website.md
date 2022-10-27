@@ -11,6 +11,10 @@ and [notes](https://github.com/readthedocs/tutorial-sphinx-markdown/blob/main/NO
 
 [Mkdocs]() is an alternative to Sphinx.
 
+## For hints
+
+We can hide solutions in panels using [sphinx-panel](https://sphinx-panels.readthedocs.io/en/sphinx-book-theme/).
+
 ## Want interactive C programming
 
 [Sphinx extensions](https://sphinx-extensions.readthedocs.io/en/latest/)
