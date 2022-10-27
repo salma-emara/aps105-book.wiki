@@ -126,6 +126,8 @@ Very handy and is very helpful!
 
 ## Motivate arrays well
 
+## For students interested, explore Smart Pointers!
+
 # Chapter 7: Arrays
 
 ## 1D
