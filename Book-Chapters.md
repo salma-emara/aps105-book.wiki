@@ -122,6 +122,8 @@ Very handy and is very helpful!
 
 ## Motivate pointers well
 
+## Extra for interested students, there are templates for different data types!
+
 # Chapter 6: Poinnters
 
 ## Motivate arrays well
