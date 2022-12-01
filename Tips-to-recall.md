@@ -17,6 +17,6 @@ If you want to print line numbers
 To highlight a particular line, use `:emphasize-lines: 3`, this will highlight line 3 in your code!
 
 
-```c``` works too, but I couldn't find documentation on line numbers and highlighting.
+``````c`````` works too, but I couldn't find documentation on line numbers and highlighting.
 
 `:caption:` is another handy tool because you can cross-refer to the code elsewhere.
