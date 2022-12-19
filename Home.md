@@ -14,4 +14,4 @@ These were some references in my learning journey I do not want to lose.
 
 [Interactive online books examples](https://github.com/salmashukry/aps105-book/wiki/Interactive-books)
 
-[Netlify](https://github.com/HangarOrg/sphinx-netlify-cicd)
+[Netlify](https://app.netlify.com/sites/learningc/settings/domain)
