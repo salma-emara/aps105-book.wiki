@@ -31,6 +31,10 @@ We can hide solutions in panels using [sphinx-panel](https://sphinx-panels.readt
 
 [Problem solved for jupyter-c-kernel](https://xuedong.github.io/programming/2017/12/27/jupyter-c-kernel.html)
 
+## Tips on Jupyter Notebook
+
+To color a word in Markdown use `<span style="color:red">word</span>`.
+
 ## Jupyter notebook in sphinx
 
 [nbsphinx](https://pypi.org/project/nbsphinx/)
