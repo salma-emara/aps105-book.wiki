@@ -16,6 +16,8 @@ These were some references in my learning journey I do not want to lose.
 
 [Netlify](https://app.netlify.com/sites/learningc/settings/domain)
 
-[Interactive Quizzes on Markdown](https://github.com/cognitive-engineering-lab/mdbook-quiz)
+[Google Analytics Site Search Tracking](https://www.optimizesmart.com/how-to-set-up-site-search-tracking-in-ga4/)
+
+[Interactive Quizzes on Markdown Example](https://github.com/cognitive-engineering-lab/mdbook-quiz)
 
 [Notes to Improve Interactivity](https://github.com/salma-emara/aps105-book/wiki/Improve-Interactivity-Notes)
