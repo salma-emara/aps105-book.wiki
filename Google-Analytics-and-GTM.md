@@ -89,3 +89,7 @@ In GA4, the approach involves setting up event tracking and using custom dimensi
 Should appear here: search_type
 
 <img width="1299" alt="image" src="https://github.com/user-attachments/assets/5718c488-69b5-4004-88a0-ec07440a7ef6">
+
+### Debugging
+
+https://support.google.com/tagmanager/answer/13034206?hl=en&ref_topic=6333310&sjid=15420046562483845309-NC
