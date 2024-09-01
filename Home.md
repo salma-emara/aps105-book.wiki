@@ -18,7 +18,7 @@ These were some references in my learning journey I do not want to lose.
 
 [Google Analytics Site Search Tracking](https://www.optimizesmart.com/how-to-set-up-site-search-tracking-in-ga4/)
 
-[Google Analytics and Google Tag Management for Search Vs. Semantic]()
+[Google Analytics and Google Tag Management for Search Vs. Semantic](https://github.com/salma-emara/aps105-book/wiki/Google-Analytics-and-GTM)
 
 [Interactive Quizzes on Markdown Example](https://github.com/cognitive-engineering-lab/mdbook-quiz)
 
