@@ -1,5 +1,13 @@
 Welcome to the repo where Snefru: Learning Programming with C is developed! The wikis referred to in the page are unorganized and are scribbles. Sorry! Working on them :)
 
+## Tracking
+
+[Google Analytics Site Search Tracking](https://www.optimizesmart.com/how-to-set-up-site-search-tracking-in-ga4/)
+
+[Google Analytics and Google Tag Management for Search Vs. Semantic](https://github.com/salma-emara/aps105-book/wiki/Google-Analytics-and-GTM)
+
+## Misc.
+
 These were some references in my learning journey I do not want to lose.
 
 [Book Chapters](https://github.com/salmashukry/aps105-book/wiki/Book-Chapters)
@@ -15,10 +23,6 @@ These were some references in my learning journey I do not want to lose.
 [Interactive online books examples](https://github.com/salmashukry/aps105-book/wiki/Interactive-books)
 
 [Netlify](https://app.netlify.com/sites/learningc/settings/domain)
-
-[Google Analytics Site Search Tracking](https://www.optimizesmart.com/how-to-set-up-site-search-tracking-in-ga4/)
-
-[Google Analytics and Google Tag Management for Search Vs. Semantic](https://github.com/salma-emara/aps105-book/wiki/Google-Analytics-and-GTM)
 
 [Interactive Quizzes on Markdown Example](https://github.com/cognitive-engineering-lab/mdbook-quiz)
 
