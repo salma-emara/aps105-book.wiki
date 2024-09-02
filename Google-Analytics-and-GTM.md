@@ -88,6 +88,8 @@ In GA4, the approach involves setting up event tracking and using custom dimensi
 
 In GA4, Reports > Engagement > Events. Look for search_type. Look for the search_type event. 
 
+You can create an empty report too as shown at the end of [this](https://www.optimizesmart.com/how-to-set-up-site-search-tracking-in-ga4/).
+
 
 ### Where?
 
