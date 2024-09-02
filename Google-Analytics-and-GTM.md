@@ -84,6 +84,11 @@ You can track the specific event using Google Tag Manager (GTM) or directly in G
 
 In GA4, the approach involves setting up event tracking and using custom dimensions to capture and analyze specific behaviors like keyword vs. semantic searches. Using GA4's custom definitions and Google Tag Manager for advanced event tracking allows you to tailor the tracking to your specific needs and differentiate based on URL patterns.
 
+### To view details
+
+In GA4, Reports > Engagement > Events. Look for search_type. Look for the search_type event. 
+
+
 ### Where?
 
 Should appear here: search_type
